@@ -19,8 +19,8 @@ module.exports = {
     ],
     listenIps: [
         {
-            ip: process.env.LISTEN_IP || '127.0.0.1',
-            announcedIp: process.env.ANNOUNCED_IP || process.env.LISTEN_IP || '127.0.0.1',
+            ip: process.env.LISTEN_IP || '0.0.0.0',
+            announcedIp: process.env.ANNOUNCED_IP || '127.0.0.1',
         }
     ],
 };
