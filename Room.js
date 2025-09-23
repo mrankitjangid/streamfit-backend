@@ -1,4 +1,3 @@
-const { listenIp } = require('../temp/mediasoup-sfu-webrtc-video-rooms/src/config');
 const config = require('./config');
 
 module.exports = class Room {
