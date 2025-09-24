@@ -61,9 +61,9 @@ module.exports = class Room {
 
         const transport = await this.router.createWebRtcTransport({
             listenIps: config.listenIps,
-            enableUdp: true,
+            enableUdp: false,
             enableTcp: true,
-            preferUdp: true
+            preferTcp: true
         });
 
         transport.on(
